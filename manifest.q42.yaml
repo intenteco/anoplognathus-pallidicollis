@@ -26,3 +26,13 @@ artifacts:
   primary_10d: "dist/anoplognathus-pallidicollis-pbr.10d"
   gtop_q42: "dist/anoplognathus-pallidicollis-gtop.q42"
   lore_q42: "dist/taxon.q42"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:f8ffd69ba6e377d3064e107e5976f5d6b3ebe6d2729a52647d7975dec7f34b06"
+  pre_upgrade_sha256: "f8ffd69ba6e377d3064e107e5976f5d6b3ebe6d2729a52647d7975dec7f34b06"
